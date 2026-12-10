@@ -1,0 +1,303 @@
+# Official links: MUFAP fund name | URL | kind (fund = the fund's own page, family = company's category/listing page)
+# ABL (https://www.ablfunds.com)
+ABL Cash Fund|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/money-market-funds/abl-cash-fund|fund
+ABL Money Market Plan I|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/money-market-funds/abl-money-market-plan-i|fund
+ABL Financial Sector Fund Plan I|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/income-funds/abl-financial-sector-plan-i|fund
+ABL Government Securities Fund|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/income-funds/abl-government-securities-fund|fund
+ABL Income Fund|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/income-funds/abl-income-fund|fund
+ABL Stock Fund|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/equity-funds/abl-stock-fund|fund
+Allied Finergy Fund|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/asset-allocation-fund/allied-finergy-fund|fund
+ABL Optimal Asset Allocation Fund|https://www.ablfunds.com/our-offerings/conventional-offerings/mutual-funds/asset-allocation-fund|family
+ABL Pension Fund|https://www.ablfunds.com/our-offerings/conventional-offerings/retirement-solutions/abl-pension-fund|fund
+ABL Islamic Cash Fund|https://www.ablfunds.com/our-offerings/shariah-compliant-offerings/mutual-funds/money-market-funds|family
+ABL Islamic Money Market Plan I|https://www.ablfunds.com/our-offerings/shariah-compliant-offerings/mutual-funds/money-market-funds|family
+ABL Islamic Income Fund|https://www.ablfunds.com/our-offerings/shariah-compliant-offerings/mutual-funds/income-funds/abl-islamic-income-fund|fund
+ABL Islamic Sovereign Plan I|https://www.ablfunds.com/our-offerings/shariah-compliant-offerings/mutual-funds/income-funds|family
+ABL Islamic Stock Fund|https://www.ablfunds.com/our-offerings/shariah-compliant-offerings/mutual-funds/equity-funds/abl-islamic-stock-fund|fund
+ABL Islamic Asset Allocation Fund|https://www.ablfunds.com/our-offerings/shariah-compliant-offerings/mutual-funds/asset-allocation-fund/abl-islamic-asset-allocation-fund|fund
+ABL Islamic Pension Fund|https://www.ablfunds.com/our-offerings/shariah-compliant-offerings/retirement-solutions-shariah/abl-islamic-pension-fund|fund
+# Al Meezan (https://www.almeezangroup.com)
+Meezan Cash Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-cash-fund|fund
+Meezan Islamic Asaan Cash Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-islamic-asaan-cash-fund|fund
+Meezan Rozana Amdani Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-rozana-amdani-fund|fund
+Meezan Daily Income Fund (MDIP I)|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-daily-income-plan-i|fund
+Meezan Daily Income Fund (Meezan Mahana Munafa Plan)|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-mahana-munafa-plan-mmmp|fund
+Meezan Daily Income Fund (Meezan Munafa Plan I)|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-munafa-plan-i|fund
+Meezan Daily Income Fund (Meezan Sehl Account Plan) (MSHP)|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-sehl-account-plan|fund
+Meezan Daily Income Fund (Meezan Super Saver Plan) (MSSP)|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-super-saver-plan|fund
+Meezan Government Securities Fund Plan I|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-government-securities-plan-i|fund
+Meezan Islamic Income Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-islamic-income-fund|fund
+Meezan Sovereign Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-sovereign-fund|fund
+Al Meezan Mutual Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/al-meezan-mutual-fund|fund
+Meezan Islamic Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-islamic-fund|fund
+Meezan Energy Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-energy-fund|fund
+Meezan Balanced Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-balanced-fund|fund
+Meezan Asset Allocation Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-asset-allocation-fund|fund
+Meezan Dynamic Asset Allocation Fund (Meezan Dividend Yield Plan)|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-dividend-yield-plan|fund
+KSE Meezan Index Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/kse-meezan-index-fund|fund
+Meezan Pakistan ETF|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-pakistan-exchange-traded-fund|fund
+Meezan Gold Fund|https://www.almeezangroup.com/regular-investor/mutual-funds/meezan-gold-fund|fund
+Meezan Tahaffuz Pension Fund|https://www.almeezangroup.com/regular-investor/meezan-tahaffuz-pension-fund|fund
+# UBL (https://www.ublfunds.com.pk)
+UBL Asset Allocation Fund|https://www.ublfunds.com.pk/funds/ubl-asset-allocation-fund/|fund
+UBL Cash Fund|https://www.ublfunds.com.pk/funds/ubl-cash-fund/|fund
+UBL Financial Sector Fund|https://www.ublfunds.com.pk/funds/ubl-financial-sector-fund/|fund
+UBL Government Securities Fund|https://www.ublfunds.com.pk/funds/ubl-government-securities-fund/|fund
+UBL Income Opportunity Fund|https://www.ublfunds.com.pk/funds/ubl-income-opportunity-fund/|fund
+UBL Liquidity Fund|https://www.ublfunds.com.pk/funds/ubl-liquidity-fund/|fund
+UBL Liquidity Plus Fund|https://www.ublfunds.com.pk/funds/ubl-liquidity-plus-fund/|fund
+UBL Money Market Fund|https://www.ublfunds.com.pk/funds/ubl-money-market-fund/|fund
+UBL Stock Advantage Fund|https://www.ublfunds.com.pk/funds/ubl-stock-advantage-fund/|fund
+UBL Pakistan Enterprise Exchange Traded Fund|https://www.ublfunds.com.pk/products-services/ubl-pakistan-enterprise-etf/|fund
+UBL Retirement Saving Fund|https://www.ublfunds.com.pk/funds/ubl-retirement-savings-fund/|fund
+Al Ameen Islamic Asset Allocation Fund|https://www.ublfunds.com.pk/funds/al-ameen-islamic-asset-allocation-fund/|fund
+Al Ameen Islamic Cash Fund|https://www.ublfunds.com.pk/funds/al-ameen-islamic-cash-fund/|fund
+Al Ameen Islamic Cash Plan I|https://www.ublfunds.com.pk/funds/al-ameen-islamic-cash-plan-i/|fund
+Al Ameen Islamic Energy Fund|https://www.ublfunds.com.pk/funds/al-ameen-islamic-energy-fund/|fund
+Al Ameen Islamic Income Fund|https://www.ublfunds.com.pk/funds/al-ameen-islamic-income-fund/|fund
+Al Ameen Islamic Sovereign Fund|https://www.ublfunds.com.pk/funds/al-ameen-islamic-sovereign-fund/|fund
+Al Ameen Shariah Stock Fund|https://www.ublfunds.com.pk/funds/al-ameen-shariah-stock-fund/|fund
+Al Ameen Islamic Money Market Fund|https://www.ublfunds.com.pk/products-and-services/mutual-fund-schemes/|family
+Al Ameen Islamic Retirement Savings Fund|https://www.ublfunds.com.pk/funds/al-ameen-islamic-retirement-savings-fund/|fund
+# AL Habib (https://alhabibfunds.com)
+AL Habib Cash Fund|https://alhabibfunds.com/first-habib-cash-fund|fund
+AL Habib Money Market Fund|https://alhabibfunds.com/al-habib-money-market-fund|fund
+AL Habib Income Fund|https://alhabibfunds.com/first-habib-income-fund|fund
+AL Habib Government Securities Fund|https://alhabibfunds.com/al-habib-government-securities-fund|fund
+AL Habib Sovereign Income Fund Plan 1|https://alhabibfunds.com/al-habib-sovereign-income-fund|fund
+AL Habib Sovereign Income Fund Plan 2|https://alhabibfunds.com/al-habib-sovereign-income-fund|fund
+AL Habib Sovereign Income Fund Plan 3|https://alhabibfunds.com/al-habib-sovereign-income-fund|fund
+AL Habib Stock Fund|https://alhabibfunds.com/first-habib-stock-fund|fund
+AL Habib Asset Allocation Fund|https://alhabibfunds.com/first-habib-asset-allocation-fund|fund
+AL Habib Pension Fund|https://alhabibfunds.com/al-habib-pension-fund-ahpf|fund
+AL Habib Islamic Cash Fund|https://alhabibfunds.com/al-habib-islamic-cash-fund|fund
+AL Habib Islamic Money Market Fund|https://alhabibfunds.com/al-habib-islamic-money-market-fund-web|fund
+AL Habib Islamic Income Fund|https://alhabibfunds.com/first-habib-islamic-income-fund|fund
+AL Habib Islamic Savings Fund|https://alhabibfunds.com/al-habib-islamic-savings-fund-ahisavf|fund
+AL Habib Islamic Stock Fund|https://alhabibfunds.com/first-habib-islamic-stock-fund|fund
+AL Habib Islamic Pension Fund|https://alhabibfunds.com/al-habib-islamic-pension-fund-ahipf|fund
+# Alfalah (https://alfalahamc.com)
+Alfalah GHP Money Market Fund|https://alfalahamc.com/fund/alfalah-ghp-money-market-fund/|fund
+Alfalah GHP Cash Fund|https://alfalahamc.com/fund/alfalah-ghp-cash-fund/|fund
+Alfalah Cash Fund - II|https://alfalahamc.com/fund/alfalah-cash-fund-ii/|fund
+Alfalah Money Market Fund - II|https://alfalahamc.com/fund/alfalah-money-market-fund-ii/|fund
+Alfalah GHP Sovereign Fund|https://alfalahamc.com/fund/alfalah-ghp-sovereign-fund/|fund
+Alfalah GHP Income Fund|https://alfalahamc.com/fund/alfalah-ghp-income-fund/|fund
+Alfalah Financial Sector Income Fund|https://alfalahamc.com/fund/alfalah-financial-sector-income-fund/|fund
+Alfalah Financial Sector Opportunity Fund|https://alfalahamc.com/fund/alfalah-financial-sector-opportunity-fund/|fund
+Alfalah Government Securities Fund Plan I|https://alfalahamc.com/fund/alfalah-government-securities-fund-plan-i/|fund
+Alfalah Government Securities Fund Plan II|https://alfalahamc.com/fund/alfalah-government-securities-fund-plan-i/|family
+Alfalah Government Securities Fund - II|https://alfalahamc.com/fund/alfalah-government-securities-fund-ii/|fund
+Alfalah MTS Fund|https://alfalahamc.com/fund/alfalah-mts-fund/|fund
+Alfalah Savings Growth Fund|https://alfalahamc.com/fund/alfalah-savings-growth-fund/|fund
+Alfalah GHP Alpha Fund|https://alfalahamc.com/fund/alfalah-ghp-alpha-fund/|fund
+Alfalah GHP Stock Fund|https://alfalahamc.com/fund/alfalah-ghp-stock-fund/|fund
+Alfalah Stock Fund - II|https://alfalahamc.com/fund/alfalah-stock-fund-ii/|fund
+Alfalah GHP Value Fund|https://alfalahamc.com/fund/alfalah-ghp-value-fund/|fund
+Alfalah Asset Allocation Fund|https://alfalahamc.com/fund/alfalah-asset-allocation-fund/|fund
+Alfalah Financial Value Fund (Alfalah Financial Value Plan I)|https://alfalahamc.com/fund/alfalah-financial-value-fund-plan-i/|fund
+Alfalah Financial Value Fund - II|https://alfalahamc.com/fund/alfalah-financial-value-fund-plan-i/|family
+Alfalah Consumer Index Exchange Traded Fund|https://alfalahamc.com/fund/alfalah-consumer-index-exchange-traded-fund/|fund
+Alfalah Islamic Amdani Fund|https://alfalahamc.com/fund/alfalah-islamic-rozana-amdani-fund/|fund
+Alfalah Islamic Money Market Fund|https://alfalahamc.com/fund/alfalah-islamic-money-market-fund/|fund
+Alfalah GHP Islamic Income Fund|https://alfalahamc.com/fund/alfalah-ghp-islamic-income-fund/|fund
+Alfalah GHP Islamic Stock Fund|https://alfalahamc.com/fund/alfalah-ghp-islamic-stock-fund/|fund
+Alfalah GHP Islamic Value Fund|https://alfalahamc.com/fund/alfalah-ghp-islamic-value-fund/|fund
+Alfalah Islamic Sovereign Fund (Alfalah Islamic Sovereign Plan I)|https://alfalahamc.com/fund/alfalah-islamic-sovereign-plan-1/|fund
+Alfalah Islamic Sovereign Fund (Alfalah Islamic Sovereign Plan II)|https://alfalahamc.com/fund/alfalah-islamic-sovereign-plan-2/|fund
+Alfalah Islamic Sovereign Fund (Alfalah Islamic Sovereign Plan III)|https://alfalahamc.com/fund/alfalah-islamic-sovereign-plan-iii/|fund
+Alfalah Islamic Asset Allocation Fund Plan I|https://alfalahamc.com/fund/alfalah-islamic-asset-allocation-plan-i/|fund
+Alfalah GHP Pension Fund|https://alfalahamc.com/fund/alfalah-ghp-pension-fund/|fund
+Alfalah GHP Islamic Pension Fund|https://alfalahamc.com/fund/alfalah-ghp-islamic-pension-fund/|fund
+Alfalah Pension Fund - II|https://alfalahamc.com/fund/alfalah-pension-fund-ii/|fund
+# MCB (https://www.mcbfunds.com)
+Alhamra Cash Management Optimizer|https://www.mcbfunds.com/mfunds/alhamra-cash-management-optimizer/|fund
+Alhamra Daily Dividend Fund|https://www.mcbfunds.com/mfunds/alhamra-daily-dividend-fund/|fund
+Alhamra Government Securities Plan I|https://www.mcbfunds.com/mfunds_categories/shariah-compliant-products/|family
+Alhamra Islamic Asset Allocation Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-asset-allocation-fund/|fund
+Alhamra Islamic Cash Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-cash-fund/|fund
+Alhamra Islamic Energy Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-energy-fund/|fund
+Alhamra Islamic Income Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-income-fund/|fund
+Alhamra Islamic Investment Savings Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-investment-savings-fund/|fund
+Alhamra Islamic Money Market Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-money-market-fund/|fund
+Alhamra Islamic Pension Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-pension-fund/|fund
+Alhamra Islamic Stock Fund|https://www.mcbfunds.com/mfunds/alhamra-islamic-stock-fund/|fund
+Alhamra Opportunity Fund (Dividend Strategy Plan)|https://www.mcbfunds.com/mfunds/alhamra-opportunity-fund/|fund
+MCB Cash Management Optimizer|https://www.mcbfunds.com/mfunds/mcb-cash-management-optimizer/|fund
+MCB DCF Income Fund|https://www.mcbfunds.com/mfunds/mcb-dcf-income-fund/|fund
+MCB Financial Sector Fund|https://www.mcbfunds.com/mfunds/mcb-financial-sector-fund/|fund
+MCB Government Securities Plan I|https://www.mcbfunds.com/mfunds/mcb-government-securities-plan-i/|fund
+MCB Money Market Fund|https://www.mcbfunds.com/mfunds/mcb-money-market-fund/|fund
+MCB Pakistan Asset Allocation Fund|https://www.mcbfunds.com/mfunds/mcb-pakistan-asset-allocation-fund/|fund
+MCB Pakistan Opportunity Fund (MCB Pakistan  Dividend Yield Plan)|https://www.mcbfunds.com/mfunds/mcb-pakistan-opportunity-fund/|fund
+MCB Pakistan Sovereign Fund|https://www.mcbfunds.com/mfunds/mcb-pakistan-sovereign-fund/|fund
+MCB Pakistan Stock Market Fund|https://www.mcbfunds.com/mfunds/mcb-pakistan-stock-market-fund/|fund
+Pakistan Capital Market Fund|https://www.mcbfunds.com/mfunds/pakistan-capital-market-fund/|fund
+Pakistan Cash Management Fund|https://www.mcbfunds.com/mfunds/pakistan-cash-management-fund/|fund
+Pakistan Income Fund|https://www.mcbfunds.com/mfunds/pakistan-income-fund/|fund
+Pakistan Pension Fund|https://www.mcbfunds.com/mfunds/pakistan-pension-fund/|fund
+# HBL (https://hblasset.com)
+HBL Cash Fund|https://hblasset.com/hbl-product/hbl-cash-fund/|fund
+HBL Money Market Fund|https://hblasset.com/hbl-product/hbl-money-market-fund/|fund
+HBL Energy Fund|https://hblasset.com/hbl-product/hbl-energy-fund/|fund
+HBL Equity Fund|https://hblasset.com/hbl-product/hbl-equity-fund/|fund
+HBL Stock Fund|https://hblasset.com/hbl-product/hbl-stock-fund/|fund
+HBL Growth Fund-Class A|https://hblasset.com/hbl-product/hbl-growth-fund-class-a/|fund
+HBL Growth Fund-Class B|https://hblasset.com/hbl-product/hbl-growth-fund-class-b/|fund
+HBL Investment Fund-Class A|https://hblasset.com/hbl-product/hbl-investment-fund-class-a/|fund
+HBL Investment Fund-Class B|https://hblasset.com/hbl-product/hbl-investment-fund-class-b/|fund
+HBL Financial Sector Income Fund Plan I|https://hblasset.com/hbl-product/hbl-financial-sector-income-fund-plan-i/|fund
+HBL Financial Sector Income Fund Plan II|https://hblasset.com/hbl-product/hbl-financial-sector-income-fund-plan-2/|fund
+HBL Government Securities Fund|https://hblasset.com/hbl-product/hbl-government-securities-fund/|fund
+HBL Income Fund|https://hblasset.com/hbl-product/hbl-income-fund/|fund
+HBL Regular Income Fund|https://hblasset.com/mutual-funds/|family
+HBL Multi Asset Fund|https://hblasset.com/hbl-product/hbl-multi-asset-fund/|fund
+HBL Total Treasury Exchange Traded Fund|https://hblasset.com/hbl-product/hbl-total-treasury-exchange-traded-fund/|fund
+HBL Islamic Asset Allocation Fund|https://hblasset.com/hbl-product/hbl-islamic-asset-allocation-fund/|fund
+HBL Islamic Equity Fund|https://hblasset.com/hbl-product/hbl-islamic-equity-fund/|fund
+HBL Islamic Stock Fund|https://hblasset.com/hbl-product/hbl-islamic-stock-fund/|fund
+HBL Islamic Income Fund|https://hblasset.com/hbl-product/hbl-islamic-income-fund/|fund
+HBL Islamic Regular Income Fund|https://hblasset.com/mutual-funds/|family
+HBL Islamic Money Market Fund|https://hblasset.com/hbl-product/hbl-islamic-money-market-fund/|fund
+HBL Islamic Savings Plan I|https://hblasset.com/hbl-product/hbl-islamic-savings-plan-1/|fund
+HBL Pension Fund|https://hblasset.com/hbl-product/hbl-pension-fund/|fund
+HBL Islamic Pension Fund|https://hblasset.com/hbl-product/hbl-islamic-pension-fund/|fund
+# NBP (https://www.nbpfunds.com)
+NBP Money Market Fund|https://www.nbpfunds.com/page/nafa-money-market-fund|fund
+NBP Money Market Liquid Fund|https://www.nbpfunds.com/page/nbp-money-market-liquid-fund|fund
+NBP Government Securities Liquid Fund|https://www.nbpfunds.com/page/nafa-government-securities-liquid-fund|fund
+NBP Cash Plan I|https://www.nbpfunds.com/investment-options/conventional-funds/fund-of-fund/nbp-cash-plan-i/|fund
+NBP Cash Plan II|https://www.nbpfunds.com/investment-options/conventional-funds/fund-of-fund/nbp-cash-plan-ii/|fund
+NBP Income Plan I|https://www.nbpfunds.com/investment-options/conventional-funds/fund-of-fund/nbp-income-plan-i/|fund
+NBP Mahana Amdani Fund|https://www.nbpfunds.com/investment-options/conventional-funds/income-funds/nbp-mahana-amdani-fund/|fund
+NBP Savings Fund|https://www.nbpfunds.com/investment-options/conventional-funds/income-funds/nbp-savings-fund/|fund
+NBP Savings Plus Fund|https://www.nbpfunds.com/page/nbp-savings-plus-fund|fund
+NBP Income Opportunity Fund|https://www.nbpfunds.com/page/nafa-income-opportunity-fund|fund
+NBP Financial Sector Income Fund|https://www.nbpfunds.com/investment-options/conventional-funds/income-funds/nbp-financial-sector-income-fund/|fund
+NBP Financial Sector Income Plus Fund|https://www.nbpfunds.com/page/nbp-financial-sector-income-plus-fund|fund
+NBP Government Securities Savings Fund|https://www.nbpfunds.com/investment-options/conventional-funds/income-funds/nbp-government-securities-savings-fund/|fund
+NBP Government Securities Plan IV|https://www.nbpfunds.com/investment-options/conventional-funds/nbp-government-securities-plans/nbp-government-securities-plan-iv/|fund
+NBP Sarmaya Izafa Fund|https://www.nbpfunds.com/investment-options/conventional-funds/asset-allocation-funds/nbp-sarmaya-izafa-fund/|fund
+NBP Stock Fund|https://www.nbpfunds.com/page/nafa-stock-fund|fund
+NBP Financial Sector Fund|https://www.nbpfunds.com/investment-options/conventional-funds/equity-funds/nbp-financial-sector-fund/|fund
+NBP Balanced Fund|https://www.nbpfunds.com/investment-options/conventional-funds/balanced-funds/nbp-balanced-fund/|fund
+NBP Pakistan Growth Exchange Traded Fund|https://www.nbpfunds.com/investment-options/conventional-funds/exchange-traded-fund/nbp-pakistan-growth-exchange-traded-fund/|fund
+NBP Islamic Money Market Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-money-market-funds/nbp-islamic-money-market-fund/|fund
+NBP Islamic Money Market Liquid Fund|https://www.nbpfunds.com/page/nbp-islamic-money-market-liquid-fund|fund
+NBP Islamic Daily Dividend Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-money-market-funds/nbp-islamic-daily-dividend-fund/|fund
+NBP Islamic Savings Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-income-funds/nbp-islamic-savings-fund/|fund
+NBP Islamic Mahana Amdani Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-income-funds/nbp-islamic-mahana-amdani-fund/|fund
+NBP Riba Free Savings Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-income-funds/nbp-riba-free-savings-fund/|fund
+NBP Islamic Income Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-income-funds/nbp-islamic-income-fund/|fund
+NBP Islamic Government Securities Plan III|https://www.nbpfunds.com/investment-options/islamic-funds/nbp-islamic-government-securities-plans/nbp-islamic-government-securities-plan-iii/|fund
+NBP Islamic Sarmaya Izafa Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-asset-allocation-funds/nbp-islamic-sarmaya-izafa-fund/|fund
+NBP Islamic Stock Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-equity-funds/nbp-islamic-stock-fund/|fund
+NBP Islamic Energy Fund|https://www.nbpfunds.com/investment-options/islamic-funds/islamic-equity-funds/nbp-islamic-energy-fund/|fund
+NBP Islamic Gold Fund|https://www.nbpfunds.com/page/nbp-islamic-gold-fund|fund
+NAFA Pension Fund|https://www.nbpfunds.com/investment-options/pension-funds/pension-funds/nafa-pension-fund/|fund
+NAFA Islamic Pension Fund|https://www.nbpfunds.com/investment-options/pension-funds/pension-funds/nafa-islamic-pension-fund/|fund
+# Atlas (https://www.atlasfunds.com.pk)
+Atlas Liquid Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-liquid-fund/|fund
+Atlas Money Market Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-money-market-fund/|fund
+Atlas Sovereign Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-sovereign-fund/|fund
+Atlas Income Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-income-fund/|fund
+Atlas Stock Market Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-stock-market-fund/|fund
+Atlas Dividend Yield Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-dividend-yield-fund/|fund
+Atlas Financial Sector Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-financial-sector-fund/|fund
+Atlas Islamic Money Market Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-islamic-money-market-fund/|fund
+Atlas Islamic Cash Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-islamic-cash-fund/|fund
+Atlas Islamic Income Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-islamic-income-fund/|fund
+Atlas Islamic Stock Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-islamic-stock-fund/|fund
+Atlas Islamic Energy Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-islamic-energy-fund/|fund
+Atlas Islamic Building Materials Fund|https://www.atlasfunds.com.pk/mutual-funds/atlas-islamic-building-materials-fund/|fund
+Atlas Pension Fund|https://www.atlasfunds.com.pk/atlas-pension-fund/|fund
+Atlas Pension Islamic Fund|https://www.atlasfunds.com.pk/pension-funds/atlas-pension-islamic-fund/|fund
+# JS (https://jsil.com)
+JS Cash Fund|https://jsil.com/js-cash-fund/|fund
+JS Money Market Fund|https://jsil.com/products/mutual-funds/conventional-products/js-money-market-fund/|fund
+JS Microfinance Sector Fund|https://jsil.com/products/mutual-funds/conventional-products/js-microfinance-sector-fund/|fund
+JS Government Securities Fund|https://jsil.com/products/mutual-funds/conventional-products/js-government-securities-fund-jsgsf/|fund
+JS Income Fund|https://jsil.com/js-income-funds/|fund
+JS Growth Fund|https://jsil.com/js-growth-fund/|fund
+JS Large Cap Fund|https://jsil.com/js-large-cap-fund/|fund
+Unit Trust of Pakistan|https://jsil.com/utp/|fund
+JS Islamic Fund|https://jsil.com/products/mutual-funds/shariah-compliant-products/js-islamic-fund/|fund
+JS Islamic Income Fund|https://jsil.com/products/mutual-funds/shariah-compliant-products/js-islamic-income-fund/|fund
+JS Islamic Money Market Fund|https://jsil.com/products/mutual-funds/shariah-compliant-products/products-mutual-funds-shariah-compliant-products-js-islamic-daily-dividend-fund-jsiddf-2/|fund
+JS Momentum Factor Exchange Traded Fund|https://jsil.com/js-exchange-traded-fund/|fund
+JS Pension Savings Fund|https://jsil.com/products/voluntary/js-pension-saving-fund/|fund
+JS Islamic Pension Savings Fund|https://jsil.com/js-islamic-pension-saving-fund/|fund
+# NIT (https://www.nit.com.pk) — site behind a bot check, so fund pages could not be verified; linking homepage
+@NIT|https://www.nit.com.pk/|family
+# Faysal (https://www.faysalfunds.com)
+Faysal Islamic Cash Fund|https://www.faysalfunds.com/fund-faysal-islamic-cash-fund|fund
+Faysal Halal Amdani Fund|https://www.faysalfunds.com/fund-faysal-halal-amdani-fund|fund
+Faysal Halal Amdani Fund II|https://www.faysalfunds.com/fund-faysal-halal-amdani-fund-ii|fund
+Faysal Halal Amdani Fund III|https://www.faysalfunds.com/fund-faysal-halal-amdani-fund-iii|fund
+Faysal Islamic Savings Growth Fund|https://www.faysalfunds.com/fund-faysal-islamic-savings-growth-fund|fund
+Faysal Islamic Special Income Plan I|https://www.faysalfunds.com/fund-faysal-islamic-special-income-plan---i|fund
+Faysal Islamic Sovereign Fund (Faysal Islamic Sovereign Plan I)|https://www.faysalfunds.com/fund-faysal-islamic-sovereign-plan---i|fund
+Faysal Islamic Sovereign Fund (Faysal Islamic Sovereign Plan II)|https://www.faysalfunds.com/fund-faysal-islamic-sovereign-plan-ii|fund
+Faysal Islamic Stock Fund|https://www.faysalfunds.com/fund-faysal-islamic-stock-fund|fund
+Faysal Islamic Stock Fund II|https://www.faysalfunds.com/fund-faysal-islamic-stock-fund-ii|fund
+Faysal Islamic Energy Fund|https://www.faysalfunds.com/fund-faysal-islamic-energy-fund|fund
+Faysal Islamic Asset Allocation Fund|https://www.faysalfunds.com/fund-faysal-islamic-asset-allocation-fund|fund
+Faysal Islamic Asset Allocation Fund II|https://www.faysalfunds.com/fund-faysal-islamic-asset-allocation-fund-ii|fund
+Faysal Islamic Asset Allocation Fund III (Faysal Shariah Flex Plan I)|https://www.faysalfunds.com/fund-faysal-shariah-flex-plan-i|fund
+Faysal Islamic Asset Allocation Fund III (Faysal Shariah Flex Plan II)|https://www.faysalfunds.com/fund-faysal-shariah-flex-plan-ii|fund
+Faysal Islamic Asset Allocation Fund III (Faysal Shariah Flex Plan III)|https://www.faysalfunds.com/fund-faysal-shariah-flex-plan-iii|fund
+Faysal Islamic Asset Allocation Fund IV (Faysal Shariah Flex Plan IV)|https://www.faysalfunds.com/fund-faysal-shariah-flex-plan-iv|fund
+Faysal Islamic Asset Allocation Fund IV (Faysal Shariah Flex Plan V)|https://www.faysalfunds.com/fund-faysal-shariah-flex-plan-v|fund
+Faysal Islamic Asset Allocation Fund IV (Faysal Shariah Flex Plan VI)|https://www.faysalfunds.com/fund-faysal-shariah-flex-plan-vi|fund
+Faysal Islamic Pension Fund|https://www.faysalfunds.com/fund-faysal-islamic-pension-fund|fund
+# Lucky (https://luckyinvestments.com.pk)
+Lucky Islamic Money Market Fund|https://luckyinvestments.com.pk/fund/lucky-islamic-money-market-fund/|fund
+Lucky Islamic Cash Fund|https://luckyinvestments.com.pk/lucky-islamic-cash-fund/|fund
+Lucky Islamic Income Fund|https://luckyinvestments.com.pk/fund/lucky-islamic-income-fund/|fund
+Lucky Islamic Stock Fund|https://luckyinvestments.com.pk/fund/lucky-islamic-stock-fund/|fund
+Lucky Islamic Energy Fund|https://luckyinvestments.com.pk/lucky-islamic-energy-fund/|fund
+Lucky Islamic Dividend Yield Fund|https://luckyinvestments.com.pk/lucky-islamic-dividend-yield-fund/|fund
+Lucky Islamic Pension Fund|https://luckyinvestments.com.pk/lucky-islamic-pension-fund/|fund
+# AKD (https://www.akdinvestment.com)
+AKD Cash Fund|https://www.akdinvestment.com/akdcf|fund
+AKD Index Tracker Fund|https://www.akdinvestment.com/akditf|fund
+AKD Opportunity Fund|https://www.akdinvestment.com/akdof|fund
+AKD Islamic Cash Fund|https://www.akdinvestment.com/akdicf|fund
+AKD Islamic Income Fund|https://www.akdinvestment.com/akdisif|fund
+AKD Islamic Stock Fund|https://www.akdinvestment.com/akdissf|fund
+Golden Arrow Stock Fund|https://www.akdinvestment.com/gasf|fund
+# AWT (https://www.awtinvestments.com)
+AWT Islamic Income Fund|https://www.awtinvestments.com/mutual-funds/awt-islamic-income-fund|fund
+AWT Islamic Money Market Fund|https://www.awtinvestments.com/mutual-funds/awt-islamic-money-market-fund|fund
+AWT Islamic Stock Fund|https://www.awtinvestments.com/mutual-funds/awt-islamic-stock-fund|fund
+AWT Islamic Asset Allocation Fund|https://www.awtinvestments.com/|family
+AWT Islamic Pension Fund|https://www.awtinvestments.com/pension-funds/awt-islamic-pension-fund|fund
+# Lakson (https://li.com.pk)
+Lakson Money Market Fund|https://li.com.pk/lakson-money-market-fund-dynamic/|fund
+Lakson Islamic Money Market Fund|https://li.com.pk/lakson-islamic-money-market-fund/|fund
+Lakson Financial Sector Income Fund|https://li.com.pk/lakson-tactical-fund-dynamic-2/|fund
+Lakson Income Fund|https://li.com.pk/lakson-income-fund-dynamic/|fund
+Lakson Equity Fund|https://li.com.pk/lakson-equity-fund-dynamic/|fund
+Lakson Asset Allocation Developed Markets Fund|https://li.com.pk/lakson-asset-allocation-developed-markets-fund/|fund
+Lakson Islamic Tactical Fund|https://li.com.pk/lakson-islamic-tactical-fund-dynamic/|fund
+Lakson Tactical Fund|https://li.com.pk/lakson-tactical-fund-dynamic/|fund
+# Pak Oman (https://pakomanfunds.com)
+Askari Cash Fund|https://pakomanfunds.com/funds/acf/|fund
+Askari Sovereign Yield Enhancer|https://pakomanfunds.com/funds/asye/|fund
+Pak Oman Income Fund|https://pakomanfunds.com/funds/pogsf/|fund
+Pak Oman Micro Finance Fund|https://pakomanfunds.com/funds/pomff/|fund
+Pak Oman Advantage Asset Allocation Fund|https://pakomanfunds.com/funds/poaaaf/|fund
+Pak Oman Advantage Islamic Income Fund|https://pakomanfunds.com/funds/poaiif/|fund
+Pak Oman Islamic Asset Allocation Fund|https://pakomanfunds.com/funds/poiaaf-islamic-allocation/|fund
+Pak Oman Daily Dividend Fund|https://pakomanfunds.com/funds/poddf/|fund
+# Pak-Qatar (https://www.pqamcl.com) — no per-fund pages; product overview page
+@Pak-Qatar|https://www.pqamcl.com/what-we-offer/|family
+# Mahaana (https://www.mahaana.com)
+Mahaana Islamic Cash Fund|https://www.mahaana.com/micf|fund
+Mahaana Islamic Index Exchange Traded Fund|https://www.mahaana.com/miietf|fund
+Mahaana Islamic Gold Fund|https://www.mahaana.com/gold|fund
+Mahaana IGI Islamic Retirement Fund|https://www.mahaana.com/miirf|fund
+# 786 (https://786investments.com)
+786 Smart Fund|https://786investments.com/dawood-income-fund-dif/|fund
+786 Islamic Money Market Fund|https://786investments.com/786-islamic-money-market-fund-786immf/|fund
+# BMA (site certificate expired), First Capital, EFU: no verified official fund page -> MUFAP profile is used as fallback

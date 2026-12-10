@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore fund types · Sprout</title>
+  <meta name="description" content="Find the type of mutual fund that matches what you want your money to do.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="explore.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232F6B4F'/%3E%3Cpath d='M32 50V28' stroke='%23FBF6EC' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z' fill='%23F4B942'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="Sprout home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="var(--green)"/>
+        <path d="M32 50V28" stroke="var(--cream)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z" fill="var(--gold)"/>
+      </svg>
+      <span>Sprout</span>
+    </a>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Explore</span>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Intro -->
+    <section class="ex-hero">
+      <div class="ex-hero-copy reveal">
+        <p class="eyebrow">Step 1 · Find your fit</p>
+        <h1>What do you want your money to <em>do?</em></h1>
+        <p class="lede">Every type of fund is built for a different kind of goal. Pick the sentence that sounds most like you. There's no wrong answer.</p>
+      </div>
+      <div class="ex-hero-art reveal" aria-hidden="true">
+        <svg viewBox="0 0 260 200">
+          <ellipse cx="130" cy="186" rx="96" ry="9" fill="#1F2A24" opacity=".08"/>
+          <!-- signpost -->
+          <rect x="124" y="40" width="10" height="146" rx="4" fill="#7A4A2A"/>
+          <g class="sign s-a"><path d="M134 48 H214 L230 64 L214 80 H134Z" fill="#CFE8D5" stroke="#1F2A24" stroke-width="3" stroke-linejoin="round"/><text x="176" y="69" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="15" fill="#1E4D38">Grow</text></g>
+          <g class="sign s-b"><path d="M124 88 H44 L28 104 L44 120 H124Z" fill="#FFE1D2" stroke="#1F2A24" stroke-width="3" stroke-linejoin="round"/><text x="80" y="109" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="15" fill="#7A2E17">Safe</text></g>
+          <g class="sign s-c"><path d="M134 128 H204 L220 144 L204 160 H134Z" fill="#FBE7B5" stroke="#1F2A24" stroke-width="3" stroke-linejoin="round"/><text x="171" y="149" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="15" fill="#7A4A00">Balance</text></g>
+          <circle cx="129" cy="36" r="9" fill="#F4B942" stroke="#1F2A24" stroke-width="3"/>
+          <!-- grass -->
+          <path d="M100 186 q4 -14 8 0 q4 -18 8 0 M146 186 q4 -12 8 0 q4 -16 8 0" fill="none" stroke="#5FAE7A" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Goal filter -->
+    <section class="goals reveal" aria-labelledby="goals-label">
+      <p id="goals-label" class="goals-label">I want to…</p>
+      <div class="chips" role="group" aria-label="Filter fund types by goal">
+        <button class="chip active" data-goal="all" aria-pressed="true">✨ See everything</button>
+        <button class="chip" data-goal="safe" aria-pressed="false">🛡️ Keep it safe</button>
+        <button class="chip" data-goal="steady" aria-pressed="false">⚖️ Grow steadily</button>
+        <button class="chip" data-goal="grow" aria-pressed="false">🚀 Grow it big</button>
+        <button class="chip" data-goal="tax" aria-pressed="false">🧾 Save on tax</button>
+        <button class="chip" data-goal="values" aria-pressed="false">🌙 Match my values</button>
+        <button class="chip" data-goal="protect" aria-pressed="false">🪙 Beat rising prices</button>
+      </div>
+    </section>
+
+    <!-- Calm to adventurous road -->
+    <section class="road-wrap reveal" aria-labelledby="road-title">
+      <div class="road-head">
+        <h2 id="road-title">The road from <em>calm</em> to <em class="hot">adventurous</em></h2>
+        <p>Calmer funds wobble less but grow slowly. Adventurous ones swing more but can grow more. Tap a stop to jump to it.</p>
+      </div>
+      <div class="road-scroll">
+        <div class="road">
+          <div class="road-end road-calm">
+            <span class="road-emoji">🌊</span>
+            <strong>Calm</strong>
+            <small>small ups &amp; downs</small>
+          </div>
+          <div class="road-track">
+            <svg class="road-svg" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="roadGrad" x1="0" x2="1">
+                  <stop offset="0" stop-color="#5FAE7A"/>
+                  <stop offset=".5" stop-color="#F4B942"/>
+                  <stop offset="1" stop-color="#E8684A"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 80 C 120 80, 180 70, 260 72 S 420 84, 520 66 S 720 40, 820 46 S 940 24, 1000 18" fill="none" stroke="url(#roadGrad)" stroke-width="26" stroke-linecap="round"/>
+              <path class="road-dash" d="M0 80 C 120 80, 180 70, 260 72 S 420 84, 520 66 S 720 40, 820 46 S 940 24, 1000 18" fill="none" stroke="#FBF6EC" stroke-width="3" stroke-dasharray="14 12"/>
+            </svg>
+            <div class="road-stops" id="roadStops"></div>
+          </div>
+          <div class="road-end road-wild">
+            <span class="road-emoji">⛰️</span>
+            <strong>Adventurous</strong>
+            <small>big ups &amp; downs</small>
+          </div>
+        </div>
+      </div>
+      <p class="road-note">🌙 Shariah-compliant and 🧾 tax-saving funds come in several flavours, so they can sit anywhere on this road.</p>
+    </section>
+
+    <!-- Legend -->
+    <section class="legend reveal" aria-label="How to read the cards">
+      <span class="legend-title">How to read a card</span>
+      <span class="legend-item">
+        <svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 22 A16 16 0 0 1 36 22" fill="none" stroke="url(#legendGrad)" stroke-width="6"/><defs><linearGradient id="legendGrad"><stop offset="0" stop-color="#5FAE7A"/><stop offset="1" stop-color="#E8684A"/></linearGradient></defs><path d="M20 22 L30 10" stroke="#1F2A24" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <b>Bumpiness:</b> how much the value jumps around
+      </span>
+      <span class="legend-item">
+        <span class="legend-pips"><i class="on"></i><i class="on"></i><i></i></span>
+        <b>Stay for:</b> how long to leave your money in
+      </span>
+    </section>
+
+    <!-- Fund cards -->
+    <section class="funds" aria-label="Fund types">
+      <div class="fund-grid" id="fundGrid"></div>
+      <p class="empty-note" id="emptyNote" hidden>Nothing matches that goal yet. Try another one.</p>
+    </section>
+
+    <!-- Unsure CTA -->
+    <section class="unsure reveal">
+      <div class="unsure-art" aria-hidden="true">
+        <svg viewBox="0 0 120 120">
+          <circle cx="60" cy="60" r="52" fill="#FBE7B5"/>
+          <path d="M60 96 V58" stroke="#2F6B4F" stroke-width="6" stroke-linecap="round"/>
+          <path d="M60 66 c-18 0-24-12-24-22 12 0 24 6 24 22z" fill="#5FAE7A"/>
+          <path d="M60 58 c0-16 12-22 24-22 0 10-6 22-24 22z" fill="#86C79A"/>
+          <text x="60" y="34" text-anchor="middle" font-family="Fraunces, serif" font-weight="700" font-size="26" fill="#1F2A24">?</text>
+        </svg>
+      </div>
+      <div>
+        <h3>Still feel unsure? That's completely normal.</h3>
+        <p>Take a few bite-sized lessons first. You'll come back here knowing exactly what to look for.</p>
+      </div>
+      <a class="unsure-btn" href="learn.html">Start Learning <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Sprout</strong> is for learning only and isn't financial advice. Mutual fund investments carry market risk, so read each scheme's documents before investing.</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="types.js"></script>
+  <script src="explore.js"></script>
+</body>
+</html>

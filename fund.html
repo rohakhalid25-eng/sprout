@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare funds · Sprout</title>
+  <meta name="description" content="Compare real mutual funds in Pakistan, side by side, in plain words.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="explore.css">
+  <link rel="stylesheet" href="fund.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232F6B4F'/%3E%3Cpath d='M32 50V28' stroke='%23FBF6EC' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z' fill='%23F4B942'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="Sprout home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="var(--green)"/>
+        <path d="M32 50V28" stroke="var(--cream)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z" fill="var(--gold)"/>
+      </svg>
+      <span>Sprout</span>
+    </a>
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <a href="explore.html">Explore</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page" id="crumbName">Funds</span>
+    </nav>
+  </header>
+
+  <main id="page">
+    <!-- Hero -->
+    <section class="fd-hero" id="hero"></section>
+
+    <!-- How it works -->
+    <section class="fd-how reveal" aria-labelledby="how-title">
+      <p class="eyebrow">How it works</p>
+      <h2 id="how-title">Three simple steps</h2>
+      <ol class="steps" id="steps"></ol>
+      <div class="know" id="know"></div>
+    </section>
+
+    <!-- How to read the numbers -->
+    <section class="glossary reveal" aria-labelledby="gl-title">
+      <h2 id="gl-title" class="sr-only">How to read the numbers</h2>
+      <div class="gl-item"><span class="gl-ico">📈</span><div><b>Return</b><small>How much the fund grew (or shrank) after fees.</small></div></div>
+      <div class="gl-item"><span class="gl-ico">🧾</span><div><b>Yearly fee</b><small>What the fund charges to run, as % of your money (so far this year).</small></div></div>
+      <div class="gl-item"><span class="gl-ico">🚪</span><div><b>Entry fee</b><small>A one-time cut when you invest (“front-end load”). 0% is best.</small></div></div>
+      <div class="gl-item"><span class="gl-ico">🐘</span><div><b>Fund size</b><small>Total money in the fund. Bigger often means more trusted.</small></div></div>
+    </section>
+
+    <!-- Controls -->
+    <section class="fd-controls reveal" aria-label="Choose what to compare">
+      <div class="tabs" id="tabs" role="tablist"></div>
+      <div class="ctrl-row">
+        <div class="seg" id="period" role="radiogroup" aria-label="Time period"></div>
+        <label class="toggle"><input type="checkbox" id="halalOnly"><span class="toggle-ui" aria-hidden="true"></span>🌙 Shariah-compliant only</label>
+      </div>
+    </section>
+
+    <!-- Race -->
+    <section class="race-wrap reveal" aria-labelledby="race-title">
+      <div class="race-head">
+        <div>
+          <p class="eyebrow">The race</p>
+          <h2 id="race-title">If you’d put in <span class="amt-wrap">PKR <input id="amount" type="text" inputmode="numeric" value="100,000" aria-label="Amount in rupees"></span> <span id="raceWhen">a year ago</span>…</h2>
+          <p class="race-sub" id="raceSub"></p>
+        </div>
+        <div class="race-legend" aria-hidden="true">
+          <span><i class="lg-up"></i>grew</span>
+          <span><i class="lg-down"></i>shrank</span>
+        </div>
+      </div>
+      <ol class="race" id="race"></ol>
+      <button class="more-btn" id="raceMore" type="button"></button>
+    </section>
+
+    <!-- Cards -->
+    <section class="meet" aria-labelledby="meet-title">
+      <div class="meet-head reveal">
+        <div>
+          <p class="eyebrow">Meet the funds</p>
+          <h2 id="meet-title"><span id="meetCount"></span> to choose from</h2>
+        </div>
+        <div class="meet-tools">
+          <label class="search"><span aria-hidden="true">🔎</span><input id="search" type="search" placeholder="Search a fund or company" aria-label="Search funds"></label>
+          <label class="sort">Sort by
+            <select id="sort">
+              <option value="ret">Best return</option>
+              <option value="fee">Lowest yearly fee</option>
+              <option value="size">Biggest</option>
+              <option value="age">Oldest</option>
+              <option value="name">A to Z</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="cards" id="cards"></div>
+      <p class="empty-note" id="noMatch" hidden>No funds match that search.</p>
+    </section>
+
+    <!-- Compare -->
+    <section class="cmp" id="cmp" hidden aria-labelledby="cmp-title">
+      <div class="cmp-head">
+        <div>
+          <p class="eyebrow">Side by side</p>
+          <h2 id="cmp-title">Your shortlist</h2>
+        </div>
+        <button class="cmp-clear" id="cmpClear" type="button">Clear</button>
+      </div>
+      <div class="cmp-scroll"><table class="cmp-table" id="cmpTable"></table></div>
+      <p class="cmp-note">🏆 marks the best in each row.</p>
+    </section>
+
+    <!-- Checklist -->
+    <section class="check reveal" aria-labelledby="check-title">
+      <h2 id="check-title">Before you invest, check these 4 things</h2>
+      <ul>
+        <li><span>1</span>Read the fund’s <b>Fund Manager Report</b> (FMR), a short monthly summary on its website.</li>
+        <li><span>2</span>Check the <b>fees</b>: yearly fee, entry fee and exit fee (“back-end load”).</li>
+        <li><span>3</span>Make sure <b>how long you can stay</b> matches the fund’s type.</li>
+        <li><span>4</span>Past returns don’t promise future returns. <b>Spread your money</b> if you can.</li>
+      </ul>
+    </section>
+
+    <p class="source" id="source"></p>
+  </main>
+
+  <!-- Compare tray -->
+  <div class="tray" id="tray" aria-live="polite">
+    <div class="tray-chips" id="trayChips"></div>
+    <a class="tray-go" href="#cmp" id="trayGo">Compare <span id="trayN">0</span></a>
+  </div>
+
+  <footer class="footer">
+    <p><strong>Sprout</strong> is for learning only and isn't financial advice. Mutual fund investments carry market risk, so read each scheme's documents before investing.</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="types.js"></script>
+  <script src="data/funds.js"></script>
+  <script src="fund.js"></script>
+</body>
+</html>

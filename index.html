@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprout · Mutual funds, minus the jargon</title>
+  <meta name="description" content="A friendly, jargon-free guide to mutual funds for first-time investors.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232F6B4F'/%3E%3Cpath d='M32 50V28' stroke='%23FBF6EC' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z' fill='%23F4B942'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Decorative background -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <svg class="growth-line" viewBox="0 0 1440 600" preserveAspectRatio="none">
+      <path d="M-20 560 C 180 540, 260 470, 420 480 S 640 380, 800 400 S 1040 250, 1180 260 S 1380 120, 1460 90" />
+    </svg>
+  </div>
+
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="Sprout home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="var(--green)"/>
+        <path d="M32 50V28" stroke="var(--cream)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z" fill="var(--gold)"/>
+      </svg>
+      <span>Sprout</span>
+    </a>
+    <span class="nav-pill"><span class="pulse"></span> Free · No sign-up · No selling</span>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Mutual funds, minus the jargon</p>
+        <h1>Grow your money,<br><em>one simple step</em><br>at a time.</h1>
+        <p class="lede">Never invested before? Perfect. We explain mutual funds the way a friend would: plain words, clear pictures, and zero pressure.</p>
+        <a class="scroll-cue" href="#choices">
+          <span>Pick where to begin</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Illustration: a jar of coins growing into a plant">
+        <svg class="plant" viewBox="0 0 400 470" aria-hidden="true">
+          <defs>
+            <linearGradient id="jarGlass" x1="0" x2="1">
+              <stop offset="0" stop-color="#ffffff" stop-opacity=".75"/>
+              <stop offset=".5" stop-color="#ffffff" stop-opacity=".35"/>
+              <stop offset="1" stop-color="#ffffff" stop-opacity=".7"/>
+            </linearGradient>
+            <radialGradient id="coinGrad" cx=".35" cy=".35" r=".8">
+              <stop offset="0" stop-color="#FFE29A"/>
+              <stop offset=".6" stop-color="#F4B942"/>
+              <stop offset="1" stop-color="#D99A1E"/>
+            </radialGradient>
+            <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+              <stop offset="0" stop-color="#F4B942" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#F4B942" stop-opacity="0"/>
+            </radialGradient>
+            <symbol id="coin" viewBox="-20 -20 40 40">
+              <circle r="18" fill="url(#coinGrad)" stroke="#C4861A" stroke-width="2"/>
+              <circle r="12" fill="none" stroke="#C4861A" stroke-width="1.6" stroke-dasharray="3 3" opacity=".7"/>
+              <path d="M-3 -6 l3 -3 3 3 M0 -9 v18" stroke="#B77A12" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+          </defs>
+
+          <!-- ground shadow -->
+          <ellipse cx="200" cy="452" rx="120" ry="12" fill="#1F2A24" opacity=".08"/>
+
+          <!-- stem -->
+          <path class="stem" d="M200 318 C 200 270, 168 245, 184 200 S 224 140, 200 82" />
+
+          <!-- leaves -->
+          <g transform="translate(192 272) rotate(200)"><path class="leaf l1" d="M0 0 C 18 -26, 62 -26, 84 0 C 62 26, 18 26, 0 0Z"/><path class="vein" d="M4 0 H70"/></g>
+          <g transform="translate(184 222) rotate(-25)"><path class="leaf l2" d="M0 0 C 18 -26, 62 -26, 84 0 C 62 26, 18 26, 0 0Z"/><path class="vein" d="M4 0 H70"/></g>
+          <g transform="translate(200 170) rotate(205)"><path class="leaf l3" d="M0 0 C 16 -22, 54 -22, 72 0 C 54 22, 16 22, 0 0Z"/><path class="vein" d="M4 0 H60"/></g>
+          <g transform="translate(210 128) rotate(-35)"><path class="leaf l4" d="M0 0 C 14 -20, 46 -20, 62 0 C 46 20, 14 20, 0 0Z"/><path class="vein" d="M4 0 H50"/></g>
+
+          <!-- bloom coin -->
+          <g class="bloom">
+            <circle cx="200" cy="64" r="56" fill="url(#glow)"/>
+            <use href="#coin" x="174" y="38" width="52" height="52"/>
+            <g class="sparkles" fill="#F4B942">
+              <path d="M140 40 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+              <path d="M256 30 l2 6 6 2 -6 2 -2 6 -2 -6 -6 -2 6 -2z"/>
+              <path d="M262 92 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+            </g>
+          </g>
+
+          <!-- falling coin -->
+          <use class="drop-coin" href="#coin" x="182" y="250" width="36" height="36"/>
+
+          <!-- jar -->
+          <g class="jar">
+            <rect x="150" y="306" width="100" height="20" rx="6" fill="#2F6B4F"/>
+            <rect x="158" y="300" width="84" height="10" rx="4" fill="#1E4D38"/>
+            <path d="M138 336 Q 138 326 150 326 H250 Q 262 326 262 336 V420 Q 262 446 236 446 H164 Q 138 446 138 420Z" fill="#CFE8D5" opacity=".55"/>
+            <!-- coins inside -->
+            <g class="jar-coins">
+              <use href="#coin" x="146" y="404" width="40" height="40"/>
+              <use href="#coin" x="180" y="408" width="40" height="40"/>
+              <use href="#coin" x="214" y="404" width="40" height="40"/>
+              <use href="#coin" x="162" y="384" width="40" height="40"/>
+              <use href="#coin" x="198" y="386" width="40" height="40"/>
+              <use href="#coin" x="180" y="364" width="40" height="40"/>
+            </g>
+            <path d="M138 336 Q 138 326 150 326 H250 Q 262 326 262 336 V420 Q 262 446 236 446 H164 Q 138 446 138 420Z" fill="url(#jarGlass)" opacity=".55" stroke="#1F2A24" stroke-opacity=".18" stroke-width="2"/>
+            <path d="M152 344 V412" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+            <rect x="176" y="342" width="48" height="18" rx="9" fill="#FBF6EC" stroke="#1F2A24" stroke-opacity=".15"/>
+            <text x="200" y="355" text-anchor="middle" font-family="DM Sans, sans-serif" font-size="10" font-weight="700" fill="#2F6B4F" letter-spacing="1">FUND</text>
+          </g>
+        </svg>
+
+        <!-- Jargon bubbles: tap to translate -->
+        <button class="jargon j1" type="button" data-depth="18" aria-label="SIP means: investing a little, every month">
+          <span class="front">SIP</span><span class="back">A little, every month</span>
+        </button>
+        <button class="jargon j2" type="button" data-depth="30" aria-label="NAV means: the price of one slice of the fund">
+          <span class="front">NAV</span><span class="back">Price of one slice</span>
+        </button>
+        <button class="jargon j3" type="button" data-depth="12" aria-label="Expense ratio means: the yearly fee">
+          <span class="front">Expense ratio</span><span class="back">The yearly fee, in %</span>
+        </button>
+        <button class="jargon j4" type="button" data-depth="24" aria-label="Diversification means: not all eggs in one basket">
+          <span class="front">Diversification</span><span class="back">Not all eggs in one basket 🥚</span>
+        </button>
+        <p class="jargon-hint">✦ Tap a buzzword to translate it</p>
+      </div>
+    </section>
+
+    <!-- Ticker of fund types -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>🌱 Index funds</span><span>🛡️ Debt funds</span><span>🚀 Equity funds</span><span>⚖️ Hybrid funds</span><span>🏦 Money market</span><span>🪙 Gold funds</span><span>🧾 Tax-saving</span><span>🌙 Shariah-compliant</span>
+        <span>🌱 Index funds</span><span>🛡️ Debt funds</span><span>🚀 Equity funds</span><span>⚖️ Hybrid funds</span><span>🏦 Money market</span><span>🪙 Gold funds</span><span>🧾 Tax-saving</span><span>🌙 Shariah-compliant</span>
+      </div>
+    </div>
+
+    <!-- CHOICES -->
+    <section class="choices" id="choices">
+      <h2 class="reveal">Where would you like to <em>begin?</em></h2>
+      <p class="choices-sub reveal">Two doors, no wrong answer. You can always switch later.</p>
+
+      <div class="cards">
+        <!-- Learn -->
+        <a class="card card-learn reveal" href="learn.html">
+          <div class="card-art" aria-hidden="true">
+            <svg viewBox="0 0 320 200">
+              <ellipse cx="160" cy="182" rx="110" ry="10" fill="#1E4D38" opacity=".12"/>
+              <!-- book -->
+              <path d="M40 150 Q 100 128 160 150 V70 Q 100 48 40 70Z" fill="#FBF6EC" stroke="#1E4D38" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M280 150 Q 220 128 160 150 V70 Q 220 48 280 70Z" fill="#fff" stroke="#1E4D38" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M40 150 Q 100 128 160 150 Q 220 128 280 150 V162 Q 220 140 160 162 Q 100 140 40 162Z" fill="#2F6B4F"/>
+              <g fill="none" stroke="#1E4D38" stroke-opacity=".35" stroke-width="3" stroke-linecap="round">
+                <path d="M60 86 Q 100 74 140 86"/><path d="M60 104 Q 100 92 140 104"/><path d="M60 122 Q 95 112 125 120"/>
+                <path d="M180 86 Q 220 74 260 86"/><path d="M180 104 Q 220 92 260 104"/>
+              </g>
+              <!-- mini chart on right page -->
+              <path class="mini-chart" d="M184 128 L 204 118 L 222 122 L 242 106 L 258 110" fill="none" stroke="#F2896B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- bulb -->
+              <g class="bulb">
+                <circle cx="160" cy="34" r="30" fill="#F4B942" opacity=".25" class="bulb-glow"/>
+                <path d="M160 10 a20 20 0 0 1 12 36 v8 h-24 v-8 a20 20 0 0 1 12 -36z" fill="#F4B942" stroke="#1E4D38" stroke-width="3"/>
+                <rect x="149" y="56" width="22" height="8" rx="3" fill="#1E4D38"/>
+                <path d="M154 30 q6 8 12 0" stroke="#1E4D38" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+                <g stroke="#F4B942" stroke-width="4" stroke-linecap="round" class="rays">
+                  <path d="M118 30 h-12"/><path d="M202 30 h12"/><path d="M128 6 l-8 -8"/><path d="M192 6 l8 -8"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="card-kicker">New to all this?</span>
+            <h3>Start Learning</h3>
+            <p>Begin from zero. What a mutual fund actually is, how it makes money, and what all those words mean, in bite-sized lessons.</p>
+            <ul class="tags">
+              <li>📖 Bite-sized lessons</li>
+              <li>⏱️ ~5 min each</li>
+              <li>🙋 No experience needed</li>
+            </ul>
+          </div>
+          <span class="card-go" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+
+        <!-- Explore -->
+        <a class="card card-explore reveal" href="explore.html">
+          <div class="card-art" aria-hidden="true">
+            <svg viewBox="0 0 320 200">
+              <ellipse cx="160" cy="182" rx="120" ry="10" fill="#7A2E17" opacity=".1"/>
+              <!-- map -->
+              <path d="M30 60 L 110 40 L 210 60 L 290 40 V160 L 210 180 L 110 160 L 30 180Z" fill="#FBF6EC" stroke="#7A2E17" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M110 40 V160 M210 60 V180" stroke="#7A2E17" stroke-opacity=".25" stroke-width="3"/>
+              <path d="M30 60 L 110 40 V160 L 30 180Z" fill="#CFE8D5" opacity=".7"/>
+              <path d="M210 60 L 290 40 V160 L 210 180Z" fill="#DCEBFA" opacity=".9"/>
+              <!-- path -->
+              <path class="trail" d="M60 150 C 90 130, 80 100, 120 100 S 170 140, 200 110 S 240 70, 262 80" fill="none" stroke="#F2896B" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+              <!-- pins -->
+              <g class="pin p1"><circle cx="60" cy="150" r="7" fill="#2F6B4F"/></g>
+              <g class="pin p2"><path d="M120 100 c-12 0 -14 -12 -14 -16 a14 14 0 0 1 28 0 c0 4 -2 16 -14 16z" fill="#F4B942" stroke="#7A2E17" stroke-width="2.5"/><circle cx="120" cy="84" r="5" fill="#7A2E17"/></g>
+              <g class="pin p3"><path d="M200 110 c-12 0 -14 -12 -14 -16 a14 14 0 0 1 28 0 c0 4 -2 16 -14 16z" fill="#5FAE7A" stroke="#7A2E17" stroke-width="2.5"/><circle cx="200" cy="94" r="5" fill="#7A2E17"/></g>
+              <!-- flag goal -->
+              <g class="flag">
+                <path d="M262 80 V30" stroke="#7A2E17" stroke-width="3.5" stroke-linecap="round"/>
+                <path class="flag-cloth" d="M262 30 h30 l-8 10 8 10 h-30z" fill="#F2896B" stroke="#7A2E17" stroke-width="2.5" stroke-linejoin="round"/>
+              </g>
+              <!-- compass -->
+              <g class="compass" transform="translate(56 64)">
+                <circle r="22" fill="#fff" stroke="#7A2E17" stroke-width="3"/>
+                <g class="needle"><path d="M0 -15 L5 0 L0 15 L-5 0Z" fill="#F2896B"/><path d="M0 0 L5 0 L0 15 L-5 0Z" fill="#7A2E17" opacity=".5"/></g>
+                <circle r="3" fill="#7A2E17"/>
+              </g>
+            </svg>
+          </div>
+          <div class="card-body">
+            <span class="card-kicker">Have a goal in mind?</span>
+            <h3>Start Exploring</h3>
+            <p>Browse fund types by what you want: grow wealth, play it safe, save tax, or something in between. Then compare options side by side.</p>
+            <ul class="tags">
+              <li>🎯 Matched to your goal</li>
+              <li>📊 Simple comparisons</li>
+              <li>🧭 Plain-English guides</li>
+            </ul>
+          </div>
+          <span class="card-go" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- PROMISES -->
+    <section class="promises">
+      <div class="promise reveal">
+        <span class="promise-icon">💬</span>
+        <h4>Plain English, always</h4>
+        <p>If we use a fancy word, we explain it right there.</p>
+      </div>
+      <div class="promise reveal">
+        <span class="promise-icon">🖼️</span>
+        <h4>Pictures over percentages</h4>
+        <p>See how funds behave instead of decoding tables.</p>
+      </div>
+      <div class="promise reveal">
+        <span class="promise-icon">🤝</span>
+        <h4>Nothing to sell you</h4>
+        <p>We're here to explain, not to push a product.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Sprout</strong> is for learning only and isn't financial advice. Mutual fund investments carry market risk, so read each scheme's documents before investing.</p>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

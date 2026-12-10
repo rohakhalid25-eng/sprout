@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn the basics · Sprout</title>
+  <meta name="description" content="Short, simply worded readings about mutual fund investing in Pakistan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500;1,9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="explore.css">
+  <link rel="stylesheet" href="learn.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232F6B4F'/%3E%3Cpath d='M32 50V28' stroke='%23FBF6EC' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z' fill='%23F4B942'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <div class="bg" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <div class="read-progress" aria-hidden="true"><span id="readBar"></span></div>
+
+  <header class="nav">
+    <a class="logo" href="index.html" aria-label="Sprout home">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="var(--green)"/>
+        <path d="M32 50V28" stroke="var(--cream)" stroke-width="5" stroke-linecap="round"/>
+        <path d="M32 32c-12 0-16-8-16-14 8 0 16 4 16 14zM32 28c0-10 8-14 16-14 0 6-4 14-16 14z" fill="var(--gold)"/>
+      </svg>
+      <span>Sprout</span>
+    </a>
+    <nav class="crumbs" aria-label="Breadcrumb" id="crumbs">
+      <a href="index.html">Home</a>
+      <span aria-hidden="true">›</span>
+      <span aria-current="page">Learn</span>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Lesson list ===== -->
+    <div id="homeView">
+      <section class="ln-hero">
+        <div class="ln-hero-copy reveal">
+          <p class="eyebrow">Start learning</p>
+          <h1>Learn the basics, <em>one cup of chai</em> at a time.</h1>
+          <p class="lede">Eight short readings, about 3 minutes each. Plain words, real examples from Pakistan, and no jargon without an explanation.</p>
+          <div class="ln-meta">
+            <div class="ring" id="ring" aria-label="Lessons read">
+              <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="18" class="ring-bg"/><circle cx="22" cy="22" r="18" class="ring-fg" id="ringFg"/></svg>
+              <b id="ringNum">0/8</b>
+            </div>
+            <div>
+              <b id="ringText">Ready when you are</b>
+              <small>Your progress is saved on this device.</small>
+            </div>
+            <a class="ln-start" id="startBtn" href="#/what-is">Start lesson 1 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+        <div class="ln-hero-art reveal" aria-hidden="true">
+          <svg viewBox="0 0 260 220">
+            <ellipse cx="130" cy="206" rx="100" ry="9" fill="#1F2A24" opacity=".08"/>
+            <!-- books -->
+            <rect x="46" y="170" width="150" height="26" rx="5" fill="#F2896B" stroke="#1F2A24" stroke-width="3"/>
+            <path d="M58 178 H184" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+            <rect x="58" y="146" width="132" height="24" rx="5" fill="#CFE8D5" stroke="#1F2A24" stroke-width="3"/>
+            <path d="M70 158 H176" stroke="#2F6B4F" stroke-width="3" stroke-linecap="round" opacity=".4"/>
+            <rect x="52" y="122" width="140" height="24" rx="5" fill="#DCEBFA" stroke="#1F2A24" stroke-width="3"/>
+            <!-- plant on top -->
+            <path d="M122 122 V70" stroke="#2F6B4F" stroke-width="5" stroke-linecap="round"/>
+            <path class="lf lf-1" d="M122 96 c-26 0-34-16-34-30 16 0 34 8 34 30z" fill="#5FAE7A" stroke="#1F2A24" stroke-width="2.5"/>
+            <path class="lf lf-2" d="M122 84 c0-24 16-32 32-32 0 14-8 32-32 32z" fill="#86C79A" stroke="#1F2A24" stroke-width="2.5"/>
+            <circle class="bloom" cx="122" cy="62" r="9" fill="#F4B942" stroke="#1F2A24" stroke-width="2.5"/>
+            <!-- chai -->
+            <g class="chai">
+              <path d="M200 150 h40 l-5 40 h-30z" fill="#fff" stroke="#1F2A24" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M202 160 h36" stroke="#C4861A" stroke-width="7"/>
+              <path d="M238 160 q14 2 10 14 q-3 8 -12 6" fill="none" stroke="#1F2A24" stroke-width="3"/>
+              <path class="steam" d="M212 140 q-6 -10 0 -18 q6 -8 0 -18" fill="none" stroke="#1F2A24" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+              <path class="steam s2" d="M226 140 q-6 -10 0 -18 q6 -8 0 -18" fill="none" stroke="#1F2A24" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+            </g>
+            <!-- coin -->
+            <g class="coin-hop"><circle cx="30" cy="160" r="12" fill="#F4B942" stroke="#1F2A24" stroke-width="2.5"/><circle cx="30" cy="160" r="6.5" fill="none" stroke="#C4861A" stroke-width="1.6"/></g>
+          </svg>
+        </div>
+      </section>
+
+      <section class="path" aria-label="Lessons">
+        <ol class="path-list" id="pathList"></ol>
+      </section>
+
+      <section class="unsure reveal ln-done">
+        <div class="unsure-art" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <circle cx="60" cy="60" r="52" fill="#CFE8D5"/>
+            <path d="M40 62 l14 14 28 -30" fill="none" stroke="#2F6B4F" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <h3>Done reading? Time to look at real funds.</h3>
+          <p>Pick a goal, then compare actual funds in Pakistan side by side.</p>
+        </div>
+        <a class="unsure-btn" href="explore.html">Start Exploring <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </section>
+    </div>
+
+    <!-- ===== One lesson ===== -->
+    <article id="lessonView" class="lesson" hidden></article>
+  </main>
+
+  <footer class="footer">
+    <p><strong>Sprout</strong> is for learning only and isn't financial advice. Mutual fund investments carry market risk, so read each scheme's documents before investing.</p>
+  </footer>
+
+  <script src="learn.js"></script>
+</body>
+</html>
